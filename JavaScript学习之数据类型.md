@@ -1,7 +1,4 @@
 # JavaScript学习之数据类型
-
-标签（空格分隔）： JavaWeb学习
-
 ---
 
 ## JS中的数据类型
@@ -23,7 +20,7 @@
     5. object: 变量是引用类型或者Null类型.
 > 下面就分别介绍上面的5种返回值
 
-- 1. Undefined类型只有一个值, 就是undefined, 如果要判断未使用关键字var定义的变量是否为undefined, 可以编写如下代码: 
+- 1.**Undefined**类型只有一个值, 就是undefined, 如果要判断未使用关键字var定义的变量是否为undefined, 可以编写如下代码: 
 ```javascript
 	alert(typeof abc);
 	
@@ -44,3 +41,35 @@
         alert("name未初始化");
     }
 ```
+- 2.**Boolean**类型只有两个值(true和false), 也可以用1表示true, 0表示false
+```javascript
+    var bYes = true;
+	var bNo = false;
+	alert(bYes);		// true
+	alert(bNo);		// false
+```
+- 3.**Number**类型可以表示整数和小数, 需要注意的是不同进制的数和小数的定义格式:
+```javascript
+    var iOctalNum = 0213;   // 八进制 0开头
+    var iHexNum = 0xFE;     // 十六进制 0x开头
+    
+    var fNum = 12.0;        // 浮点数要有小数点和至少小数点后一位
+    
+    // Number类型的特殊值
+    var max = Number.MAX_VALUE;     // 表示Number类型可以存储的最大值
+    var min = Number.MIN_VALUE;     // 表示Number类型可以存储的最小值
+```
+
+- 4.**String**类型用来表示字符串, String类型的值可以使用双引号""和单引号''表示.
+```javascript
+    var sName1 = "未来";
+    var sNames = '希望';
+```
+再String中还有一些字符串具有特殊的含义, 叫做转义字符:
+|转义字符|含义|
+|--|--|
+|\n|换行|
+|\t|制表符|
+|\b|空格|
+|\r|回车|
+|\f|换页符|
